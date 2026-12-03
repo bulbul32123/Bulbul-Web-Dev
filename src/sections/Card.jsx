@@ -103,7 +103,11 @@ export default function Card({ data }) {
           <div className="overflow-hidden mt-2">
             <div className="flex gap-3 pr-16">
               <Link to={link} className="underline">Live preview</Link>
-              <Link to={gitLink} className="underline">GitHub</Link>
+              {gitLink && (
+                <Link to={gitLink} className="underline">
+                  GitHub
+                </Link>
+              )}
             </div>
           </div>
         </div>

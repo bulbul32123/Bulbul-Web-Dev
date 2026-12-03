@@ -7,6 +7,8 @@ import ReactIcon from "../../public/icons/techStacks/React";
 import ReduxIcon from "../../public/icons/techStacks/Redux";
 import SassIcon from "../../public/icons/techStacks/Sass";
 import TailwindIcon from "../../public/icons/techStacks/Tailwind";
+import TypeScriptIcon from "../../public/icons/techStacks/Typescript";
+import AstroIcon from "../../public/icons/techStacks/AstroIcon";
 
 export const projectData = [
   {
@@ -93,7 +95,28 @@ export const projectData = [
   },
 
   {
-    id: 99,
+    id: 2334,
+    title: "KD Calculator",
+    link: "https://kd-calculator.com/",
+    imgSrc: "/images/project7.png",
+    stacks: [
+      {
+        name: "Astro",
+        icon: AstroIcon,
+      },
+      {
+        name: "TypeScipt",
+        icon: TypeScriptIcon,
+      },
+      {
+        name: "TailwindCss",
+        icon: TailwindIcon,
+      },
+    ],
+    status: ["All", " /", " Clone", " /", " Function"],
+  },
+  {
+    id: 939,
     title: "Youtube",
     link: "https://youtubeclonewithreactjs.netlify.app/",
     imgSrc: "/images/project-3.webp",
@@ -113,27 +136,5 @@ export const projectData = [
     ],
     status: ["All", " /", " Clone", " /", " Function"],
     gitLink: "https://github.com/bulbul32123/Youtube-Clone",
-  },
-  {
-    id: 234,
-    title: "Google Searcher",
-    stacks: [
-      {
-        name: "Reactjs",
-        icon: ReactIcon,
-      },
-      {
-        name: "Tailwidcss",
-        icon: TailwindIcon,
-      },
-      {
-        name: "Figma",
-        icon: FigmaIcon,
-      },
-    ],
-    link: "https://google-searcher.netlify.app/",
-    imgSrc: "/images/project-4.webp",
-    gitLink: "https://github.com/bulbul32123/Google-Search-App",
-    status: ["All", " /", " Clone", " /", " Function"],
-  },
+  }
 ];
